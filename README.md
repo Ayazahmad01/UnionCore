@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="UnionCore project cover" width="100%">
+</div>
+
 # UnionCore
 
 **Accounting and client management workspace | Next.js · React · Supabase**
